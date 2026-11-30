@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#7d0909">
+<meta name="description" content="Order delicious Royal Biriani. Chicken, beef and plain biriani with free delivery within town.">
+<title>Royal Biriani | Taste the Royal Goodness</title>
+<style>
+:root{--red:#a90f16;--deep:#390b08;--gold:#f4bd19;--cream:#fff8e8;--ink:#271411}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
+header{background:linear-gradient(115deg,#390b08,#8e1013);color:white;padding:14px 5%;display:flex;align-items:center;justify-content:space-between;gap:18px;position:sticky;top:0;z-index:5;box-shadow:0 3px 14px #0002}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:1.15rem}.brand img{width:58px;height:58px;object-fit:contain;background:white;border-radius:50%;border:2px solid var(--gold)}
+nav{display:flex;gap:22px;align-items:center}nav a{color:white;text-decoration:none;font-weight:700;font-size:.95rem}nav a:hover{color:var(--gold)}
+.btn{display:inline-block;background:var(--gold);color:#2d1008;text-decoration:none;font-weight:800;padding:13px 20px;border-radius:30px;border:0;cursor:pointer}
+.hero{background:linear-gradient(90deg,#260b08dd,#260b0840),url('assets/royal-biriani-flyer.jpg') center 43%/cover;min-height:440px;display:flex;align-items:center;padding:55px 7%;color:white}
+.hero-copy{max-width:570px}.eyebrow{color:var(--gold);font-weight:800;letter-spacing:2px;text-transform:uppercase}.hero h1{font-family:Georgia,serif;font-size:clamp(2.5rem,6vw,4.8rem);line-height:1.02;margin:12px 0}.hero p{font-size:1.15rem;line-height:1.6;max-width:480px}.hero .btn{margin-top:12px}
+section{padding:58px 6%}.section-title{text-align:center;margin:0 auto 30px}.section-title h2{font-family:Georgia,serif;font-size:2.2rem;margin:0 0 9px;color:var(--deep)}.section-title p{color:#725d55;margin:0}
+.menu{background:var(--cream)}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;max-width:1050px;margin:auto}
+.card{background:white;border:1px solid #f0dfc5;border-radius:18px;overflow:hidden;box-shadow:0 8px 25px #4b1b1010;display:flex;flex-direction:column}.food-img{height:165px;background:linear-gradient(135deg,#f7dfae,#fff4d8);display:flex;align-items:center;justify-content:center;font-size:4.3rem}.card-body{padding:20px;display:flex;flex-direction:column;flex:1}.card h3{margin:0 0 8px;font-size:1.2rem}.price{font-size:1.55rem;color:var(--red);font-weight:900;margin:5px 0 16px}.card .btn{margin-top:auto;text-align:center}
+.promo{background:#fff;color:var(--deep);text-align:center;padding:30px 15px}.promo strong{color:var(--red)}.promo p{margin:8px 0}
+.order{background:#fff}.order-wrap{max-width:760px;margin:auto;background:var(--cream);border:1px solid #f0dfc5;border-radius:20px;padding:26px;box-shadow:0 8px 28px #4b1b1010}
+form{display:grid;grid-template-columns:1fr 1fr;gap:15px}label{font-weight:700;font-size:.92rem;display:block;margin-bottom:7px}input,select,textarea{width:100%;padding:13px;border:1px solid #d8c6ad;border-radius:10px;font:inherit;background:white;color:var(--ink)}textarea{min-height:90px;resize:vertical}.full{grid-column:1/-1}.total{font-size:1.25rem;font-weight:900;color:var(--red);padding:12px 0}.submit{width:100%;font-size:1rem;background:#168b4b;color:white;padding:15px;border:0;border-radius:12px;font-weight:900;cursor:pointer}
+.flyer{background:#f9f3e8;text-align:center}.flyer img{width:min(100%,560px);height:auto;border-radius:14px;box-shadow:0 12px 35px #0002}
+footer{background:var(--deep);color:white;text-align:center;padding:28px 15px}footer p{margin:7px}.phone{color:var(--gold);font-weight:900;font-size:1.2rem}
+@media(max-width:760px){header{padding:10px 4%;flex-wrap:wrap}.brand{font-size:1rem}.brand img{width:48px;height:48px}nav{width:100%;justify-content:center;gap:16px;order:3}nav a{font-size:.85rem}.header-cta{margin-left:auto}.hero{min-height:400px;padding:45px 6%;background-position:58% center}.cards{grid-template-columns:1fr;max-width:430px}.food-img{height:145px}section{padding:45px 5%}}
+@media(max-width:430px){form{grid-template-columns:1fr}.full{grid-column:auto}.header-cta{padding:10px 13px;font-size:.85rem}nav{gap:12px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><img src="assets/royal-biriani-logo.png" alt="Royal Biriani logo"><span>ROYAL BIRIANI</span></div>
+  <nav><a href="#menu">Menu</a><a href="#order">Order</a><a href="#contact">Contact</a></nav>
+  <a class="btn header-cta" href="#order">Order Now</a>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-copy">
+    <div class="eyebrow">Delicious • Fresh • Royal Taste</div>
+    <h1>Taste the<br>Royal Goodness</h1>
+    <p>Enjoy delicious Royal Biriani, freshly prepared and packed with flavour. Place your order and enjoy free delivery within town.</p>
+    <a class="btn" href="#menu">Explore Our Menu</a>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="section-title"><h2>Our Royal Menu</h2><p>Choose your favourite biriani</p></div>
+  <div class="cards">
+    <article class="card"><div class="food-img" aria-hidden="true">🍗🍚</div><div class="card-body"><h3>Royal Biriani + Kuku</h3><p>Flavourful biriani served with chicken.</p><div class="price">TSh 7,000</div><button class="btn" onclick="choose('Royal Biriani + Kuku',7000)">Order this</button></div></article>
+    <article class="card"><div class="food-img" aria-hidden="true">🍖🍚</div><div class="card-body"><h3>Royal Biriani + Nyama ya Ng’ombe</h3><p>Delicious biriani served with beef.</p><div class="price">TSh 6,000</div><button class="btn" onclick="choose('Royal Biriani + Nyama ya Ng’ombe',6000)">Order this</button></div></article>
+    <article class="card"><div class="food-img" aria-hidden="true">🍚</div><div class="card-body"><h3>Royal Biriani Plain</h3><p>Enjoy the royal biriani on its own.</p><div class="price">TSh 5,000</div><button class="btn" onclick="choose('Royal Biriani Plain',5000)">Order this</button></div></article>
+  </div>
+</section>
+
+<div class="promo"><h2>Free Delivery <strong>Within Town</strong></h2><p>Thursday is the best day to place your order.</p></div>
+
+<section class="order" id="order">
+  <div class="section-title"><h2>Place Your Order</h2><p>Fill in your details and send your order directly to WhatsApp.</p></div>
+  <div class="order-wrap">
+    <form id="orderForm">
+      <div class="full"><label for="meal">Choose your meal</label><select id="meal" required><option value="Royal Biriani + Kuku" data-price="7000">Royal Biriani + Kuku — TSh 7,000</option><option value="Royal Biriani + Nyama ya Ng’ombe" data-price="6000">Royal Biriani + Nyama ya Ng’ombe — TSh 6,000</option><option value="Royal Biriani Plain" data-price="5000">Royal Biriani Plain — TSh 5,000</option></select></div>
+      <div><label for="qty">Quantity</label><input id="qty" type="number" min="1" max="100" value="1" required></div>
+      <div><label for="customer">Your name</label><input id="customer" type="text" placeholder="Enter your name" required></div>
+      <div class="full"><label for="location">Delivery location</label><input id="location" type="text" placeholder="Street / area / landmark" required></div>
+      <div class="full"><label for="notes">Extra instructions (optional)</label><textarea id="notes" placeholder="Any special instructions?"></textarea></div>
+      <div class="full"><div class="total" id="total">Total: TSh 7,000</div><button class="submit" type="submit">Order via WhatsApp</button></div>
+    </form>
+  </div>
+</section>
+
+<section class="flyer">
+  <div class="section-title"><h2>Our Menu & Brand</h2><p>See the Royal Biriani flyer</p></div>
+  <img src="assets/royal-biriani-flyer.jpg" alt="Royal Biriani menu flyer with meal prices and free delivery details">
+</section>
+</main>
+
+<footer id="contact">
+  <p><strong>ROYAL BIRIANI</strong> — Taste the Royal Goodness</p>
+  <p>Free delivery within town</p>
+  <p class="phone">WhatsApp / Call: 0755 718 832</p>
+  <p>© <span id="year"></span> Royal Biriani</p>
+</footer>
+
+<script>
+const meal=document.getElementById('meal'),qty=document.getElementById('qty'),total=document.getElementById('total');
+function price(){return Number(meal.options[meal.selectedIndex].dataset.price)}
+function updateTotal(){const n=Math.max(1,Number(qty.value)||1);total.textContent='Total: TSh '+(price()*n).toLocaleString('en-US')}
+function choose(name,cost){meal.value=name;updateTotal();document.getElementById('order').scrollIntoView({behavior:'smooth'})}
+meal.addEventListener('change',updateTotal);qty.addEventListener('input',updateTotal);
+document.getElementById('orderForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const name=document.getElementById('customer').value.trim();
+ const location=document.getElementById('location').value.trim();
+ const quantity=Math.max(1,Number(qty.value)||1);
+ const notes=document.getElementById('notes').value.trim();
+ const amount=price()*quantity;
+ const message=`Hello Royal Biriani! I would like to place an order.\n\nMeal: ${meal.value}\nQuantity: ${quantity}\nUnit price: TSh ${price().toLocaleString('en-US')}\nTotal: TSh ${amount.toLocaleString('en-US')}\nName: ${name}\nDelivery location: ${location}\nExtra instructions: ${notes||'None'}\n\nPlease confirm my order.`;
+ window.open('https://wa.me/255755718832?text='+encodeURIComponent(message),'_blank');
+});
+document.getElementById('year').textContent=new Date().getFullYear();
+updateTotal();
+</script>
+</body>
+</html>
