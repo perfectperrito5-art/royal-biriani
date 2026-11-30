@@ -1,0 +1,18 @@
+ROYAL BIRIANI WEBSITE
+
+HOW TO USE
+1. Extract the ZIP file.
+2. Keep the assets folder next to index.html.
+3. Open index.html in a browser to preview the website.
+4. To publish it, upload index.html and the assets folder to a static hosting service such as Netlify, GitHub Pages, or your web host.
+
+ORDERING
+The order form opens WhatsApp with a pre-filled order message to +255 755 718 832.
+
+EDITING
+The menu prices are set in index.html:
+- Chicken: TSh 7,000
+- Beef: TSh 6,000
+- Plain: TSh 5,000
+
+The supplied flyer is used as the menu/flyer image, and the supplied logo is used in the header.
